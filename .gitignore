@@ -22,3 +22,8 @@ local.properties
 *.jks
 *.keystore
 keystore.properties
+
+# 发布产物上传到 GitHub Releases，不提交到源码仓库
+app/release/
+*.apk
+*.aab

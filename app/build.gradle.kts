@@ -14,17 +14,18 @@ android {
         applicationId = "com.example.timetable"
         minSdk = 26
         targetSdk = 37
-        versionCode = 1
-        versionName = "1.0"
+        versionCode = 2
+        versionName = "1.0.0"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 
     buildTypes {
         release {
+            // 首个发布版本先关闭 R8 优化，保证与 debug 行为一致；
+            // 等后续版本再做混淆/优化并完整回归。
             optimization {
-                enable = true
-                packageScope = setOf("androidx.**", "kotlin.**", "kotlinx.**")
+                enable = false
             }
         }
     }
