@@ -1,0 +1,24 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Kotlin/Gradle 本地缓存和 IDE 本地配置
+.kotlin/
+/.idea/
+
+# 签名文件绝不提交到 GitHub
+*.jks
+*.keystore
+keystore.properties
